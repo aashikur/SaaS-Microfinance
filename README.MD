@@ -15,7 +15,7 @@ E-Kisty isn’t just software – it’s a **complete digital ecosystem** for ma
 [Dashboard Inspiration](https://themesbrand.com/velzon/html/creative/dashboard-crypto.html) | 
 [Dashboard Preview (PDF)](./DashBoard.pdf) | 
 [Project Document](https://docs.google.com/document/d/1EzuuI7wt8q8ttOp1YSQ9f_uKrWZXi3HFW_DOdJvb-3E/edit?tab=t.zfuhvqbajyiu)
-
+[Mobile Dashboard](https://preview.themeforest.net/item/adminux-mobile-responsive-html-template/full_screen_preview/19913470)
 
 ---
 
